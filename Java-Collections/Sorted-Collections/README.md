@@ -38,3 +38,23 @@
 - Uses compare().
 - Defined separately from the class.
 - Belongs to java.util.
+
+## 5. Binary Search Tree
+- Left child contains smaller values.
+- Right child contains greater values.
+- Each node has at most two children.
+- Red-Black Tree is a self-balancing BST.
+
+## 6. Interval and Range
+- An interval represents a range between two values.
+- Intervals can overlap or be non-overlapping.
+- Common problems include merging overlapping intervals.
+
+## 7. Custom Object Sorting
+- Used to sort user-defined objects.
+- Comparator defines custom sorting rules.
+- compare() is used for comparison.
+
+## 8. Kth Smallest Element
+- Finds the kth smallest element in a collection.
+- Sorting the array and accessing index k-1 is one simple approach.
