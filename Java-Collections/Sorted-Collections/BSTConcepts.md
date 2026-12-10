@@ -23,10 +23,10 @@ A Binary Search Tree is a binary tree in which:
 ## 4. Time Complexity
 
 | Operation | Average | Worst |
-|---|---|---|
-| Search | O(log n) | O(n) |
-| Insert | O(log n) | O(n) |
-| Delete | O(log n) | O(n) |
+|-----------|---------|-------|
+|    Search | O(log n)| O(n)  |
+|    Insert | O(log n)| O(n)  |
+|    Delete | O(log n)| O(n)  |
 
 ## 5. Balanced BST
 A balanced BST maintains its height to keep operations efficient.
